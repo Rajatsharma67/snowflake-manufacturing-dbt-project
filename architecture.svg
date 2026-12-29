@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+<title id="title">Snowflake manufacturing analytics architecture</title>
+<desc id="desc">CSV seeds load into Snowflake via dbt, then staging views and ephemeral intermediate models feed marts. An inventory snapshot tracks changes over time.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#133B55"/><stop offset="1" stop-color="#081D30"/></linearGradient><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#72D9F5"/></marker></defs>
+<rect width="1120" height="420" rx="22" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="32" y="42" fill="#72D9F5" font-size="13" font-weight="700" letter-spacing="3">MANUFACTURING ANALYTICS</text>
+<text x="32" y="78" fill="#FFFFFF" font-size="28" font-weight="700">From seeds to analytical marts</text>
+<text x="32" y="104" fill="#B7D2E3" font-size="15">dbt transformations on Snowflake</text>
+<g stroke="#72D9F5" stroke-width="2.5" marker-end="url(#arrow)"><path d="M228 215h28"/><path d="M456 215h28"/><path d="M684 215h28"/></g>
+<g fill="#173B53" stroke="#376078" stroke-width="1.5">
+<rect x="28" y="135" width="198" height="170" rx="14"/><rect x="256" y="135" width="198" height="170" rx="14"/><rect x="484" y="135" width="198" height="170" rx="14"/><rect x="712" y="135" width="380" height="170" rx="14"/>
+</g>
+<g fill="#72D9F5" font-size="11" font-weight="700" letter-spacing="1.2">
+<text x="43" y="160">01 · SEED</text><text x="271" y="160">02 · STAGE</text><text x="499" y="160">03 · REFINE</text><text x="727" y="160">04 · SERVE</text>
+</g>
+<g fill="#FFFFFF" font-size="20" font-weight="700">
+<text x="43" y="194">CSV seeds</text><text x="271" y="194">Staging views</text><text x="499" y="194">Intermediate</text><text x="727" y="194">Marts &amp; history</text>
+</g>
+<g fill="#C6DEED" font-size="15">
+<text x="43" y="224">Production</text><text x="43" y="246">Machines</text><text x="43" y="268">Inventory</text>
+<text x="271" y="224">stg_production</text><text x="271" y="246">stg_machines</text><text x="271" y="268">stg_inventory</text>
+<text x="499" y="224">Machine efficiency</text><text x="499" y="246">Stock classification</text><text x="499" y="268">Ephemeral SQL</text>
+<text x="727" y="224">fact_production · incremental</text><text x="727" y="246">dim_machines · fact_inventory</text><text x="727" y="268">inventory_snapshot · change history</text>
+</g>
+<path d="M355 305v24h545v-24" fill="none" stroke="#72D9F5" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="394" y="350" fill="#B7D2E3" font-size="14">Snapshot reads stg_inventory directly</text>
+<text x="32" y="390" fill="#B7D2E3" font-size="14">Snowflake warehouse · dbt seeds, models, tests and snapshots</text>
+</g></svg>
